@@ -104,7 +104,8 @@
         <dependency>
             <groupId>com.h2database</groupId>
             <artifactId>h2</artifactId>
-            <scope>test</scope>
+            <!-- runtime : le profil demo l'utilise en production gratuite (Render) -->
+            <scope>runtime</scope>
         </dependency>
     </dependencies>
 

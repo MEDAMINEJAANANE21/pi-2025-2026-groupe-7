@@ -1,0 +1,13 @@
+# Profil de démonstration en ligne (Render, offre gratuite) : base H2 en mémoire, aucune base externe.
+# Les données repartent de zéro à chaque redémarrage : le bouton « Charger la démo » les recrée.
+spring:
+    datasource:
+        # Mêmes réglages que les tests d'intégration (src/test/resources/application.yml)
+        url: jdbc:h2:mem:demo;DB_CLOSE_DELAY=-1
+        driver-class-name: org.h2.Driver
+        username: sa
+        password:
+    jpa:
+        database-platform: org.hibernate.dialect.H2Dialect
+        hibernate:
+            ddl-auto: create

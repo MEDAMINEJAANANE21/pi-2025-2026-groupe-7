@@ -1,0 +1,18 @@
+# Déploiement de la démo sur Render (offre gratuite) : une seule image, base H2 en mémoire.
+# Le service s'endort après 15 min sans visite ; le premier chargement prend alors environ une minute.
+services:
+  - type: web
+    name: cybercommandes
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /actuator/health
+    envVars:
+      - key: SPRING_PROFILES_ACTIVE
+        value: demo
+      # 512 Mo de mémoire sur l'offre gratuite
+      - key: JAVA_OPTS
+        value: -Xmx300m -XX:+UseSerialGC -Xss512k
+      # Facultatif : sans clé, les distances sont estimées à vol d'oiseau
+      - key: ORS_KEY
+        sync: false
