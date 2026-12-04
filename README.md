@@ -2,6 +2,10 @@
 
 **Préparer en quelques minutes les tournées de livraison d'une journée.**
 
+> **Démo en ligne : [cybercommandes.onrender.com](https://cybercommandes.onrender.com)**
+> Hébergement gratuit : si le site est en veille, le premier chargement prend environ une minute.
+> Pour essayer, chargez le jeu d'essai depuis la page Livraisons.
+
 CyberCommandes aide un planificateur d'entrepôt à répartir les colis du jour entre ses
 véhicules. L'application calcule plusieurs plans de tournées, les compare en distance, en temps
 et en coût, puis laisse le planificateur ajuster le plan retenu à la main avant d'imprimer les
